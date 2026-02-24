@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John David | Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* HERO SECTION */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:4px solid #00f5a0;
+    object-fit:cover;
+    box-shadow:0 0 30px rgba(0,245,160,0.6);
+}
+
+.hero h1{
+    font-size:38px;
+    margin-top:20px;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:0.8;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 28px;
+    background:linear-gradient(45deg,#00f5a0,#00d9f5);
+    border:none;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #00f5a0;
+}
+
+/* SECTION DESIGN */
+.section{
+    max-width:1000px;
+    margin:60px auto;
+    padding:40px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+}
+
+.section h2{
+    margin-bottom:20px;
+    font-size:26px;
+    color:#00f5a0;
+    border-left:5px solid #00f5a0;
+    padding-left:15px;
+}
+
+.section p, .section li{
+    line-height:1.8;
+    font-size:16px;
+}
+
+.skills, .projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.card:hover{
+    background:linear-gradient(45deg,#00f5a0,#00d9f5);
+    color:black;
+    transform:translateY(-10px);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    background:rgba(0,0,0,0.4);
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="2.jpg" alt="Profile Picture">
+    <h1>John David Paradero</h1>
+    <p>BS Information Technology | 3rd Year | Southeast</p>
+    <button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+        Explore My Portfolio
+    </button>
+</div>
+
+<!-- PERSONAL INFO -->
+<div class="section" id="about">
+    <h2>👤 Personal Information</h2>
+    <p><strong>Name:</strong> John David Paradero</p>
+    <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
+    <p><strong>Year:</strong> 3rd Year College</p>
+    <p><strong>Section:</strong> Southeast</p>
+</div>
+
+<!-- CAREER OBJECTIVE -->
+<div class="section">
+    <h2>🎯 Career Objective</h2>
+    <p>
+        To become a skilled IT professional specializing in web and software development,
+        creating innovative digital solutions while continuously enhancing my technical expertise.
+    </p>
+</div>
+
+<!-- SKILLS -->
+<div class="section">
+    <h2>🛠 Skills</h2>
+    <div class="skills">
+        <div class="card">HTML & CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Computer Troubleshooting</div>
+        <div class="card">Microsoft Office</div>
+        <div class="card">Team Collaboration</div>
+    </div>
+</div>
+
+<!-- PROJECTS -->
+<div class="section">
+    <h2>📂 Projects</h2>
+    <div class="projects">
+        <div class="card">Personal Portfolio Website</div>
+        <div class="card">Student Record Management System</div>
+        <div class="card">JavaScript Calculator</div>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section">
+    <h2>📞 Contact Information</h2>
+    <p>Email: paraderojohndavid@email.com</p>
+    <p>Phone: 09621272076</p>
+    <p>Location: Maalat, Cebu, Philippines</p>
+</div>
+
+<footer>
+    © 2026 John David Paradero | All Rights Reserved
+</footer>
+
+</body>
+</html>
